@@ -17,10 +17,10 @@ function App() {
     client.models.Todo.create({ content: window.prompt("Todo content") });
   }
 
-  return (
+  return ( 
     <main>
       <h1>My todos</h1>
-      <button onClick={createTodo}>+ new</button>
+      <button onClick={createTodo}>++ NEW TODO ++</button>
       <ul>
         {todos.map((todo) => (
           <li key={todo.id}>{todo.content}</li>
